@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Inicio - Reinos de Azeroth";
+}
+
+<div class="text-center">
+    <h1 class="display-4 mb-4">⚔️ Bienvenido al Portal de @ViewBag.NombreReino ⚔️</h1>
+    <p class="lead">Un mundo de héroes, alianzas y guerras eternas te espera.</p>
+
+    <div class="row mt-5 justify-content-center">
+        <div class="col-md-3 mb-4">
+            <div class="card bg-dark text-light border-warning">
+                <div class="card-body">
+                    <h3>@ViewBag.HeroesActivos</h3>
+                    <p>Héroes activos</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card bg-dark text-light border-warning">
+                <div class="card-body">
+                    <h3>@ViewBag.MisionesDisponibles</h3>
+                    <p>Misiones disponibles</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card bg-dark text-light border-warning">
+                <div class="card-body">
+                    <h3>@ViewBag.BatallasEnCurso</h3>
+                    <p>Batallas en curso</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a class="btn-wow mt-4" asp-controller="Home" asp-action="Historia">📜 Explorar Historia</a>
+</div>

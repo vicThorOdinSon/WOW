@@ -1,0 +1,21 @@
+﻿@model WOW.Models.Maestro
+@{
+    ViewData["Title"] = "Detalle del Maestro";
+}
+
+<h1 class="text-center mb-4">📜 Detalle del Maestro</h1>
+
+<div class="wow-section">
+    <h3 class="text-warning">@Model.TituloCompleto</h3>
+    <p><strong>Código:</strong> @Model.CodigoMaestro</p>
+    <p><strong>Correo:</strong> @Model.Correo</p>
+    <p><strong>Canal:</strong> @Model.CanalComunicacion</p>
+    <p><strong>Especialidad:</strong> @Model.Especialidad</p>
+    <p><strong>Sello Mágico:</strong> @Model.NumeroSelloMagico</p>
+    <p><strong>Horarios:</strong> @Model.Horarios</p>
+    <p><strong>Años de Experiencia:</strong> @Model.AniosExperiencia</p>
+
+    <div class="text-center mt-3">
+        <a asp-action="Index" class="btn-wow">⬅️ Volver</a>
+    </div>
+</div>

@@ -1,0 +1,129 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Santuario de Azeroth - Tablero";
+
+    // 🔮 Convertimos la lista anónima en objetos legibles para Chart.js
+    var estadisticas = ((IEnumerable<object>)ViewBag.MisionesPorEstado)
+        .Select(x => new
+        {
+            Estado = x.GetType().GetProperty("Estado")?.GetValue(x)?.ToString(),
+            Cantidad = (int?)x.GetType().GetProperty("Cantidad")?.GetValue(x)
+        })
+        .ToList();
+
+    // 🧙 Datos simulados para panel inferior
+    var ultimosHeroes = new List<string> { "Tharion", "Brakka", "Elandra" };
+    var ultimasMisiones = new List<string> { "Defender Ventormenta", "Recolectar Cristales Arcanos", "Explorar las Cavernas del Tiempo" };
+}
+
+<h1 class="text-center mb-4 text-warning">🏰 Santuario de Azeroth</h1>
+<p class="text-center text-light mb-5">Monitoreo de Héroes, Maestros y Misiones</p>
+
+<!-- 🔱 Tarjetas de conteo -->
+<div class="row text-center mb-5">
+    <div class="col-md-4">
+        <div class="card bg-dark text-light border-warning shadow-lg">
+            <div class="card-body">
+                <h3>@ViewBag.TotalHeroes</h3>
+                <p>Héroes Registrados</p>
+                <a asp-controller="Heroes" asp-action="Index" class="btn-wow btn-sm">⚔️ Ver Héroes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark text-light border-warning shadow-lg">
+            <div class="card-body">
+                <h3>@ViewBag.TotalMaestros</h3>
+                <p>Maestros Registrados</p>
+                <a asp-controller="Maestros" asp-action="Index" class="btn-wow btn-sm">🔮 Ver Maestros</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark text-light border-warning shadow-lg">
+            <div class="card-body">
+                <h3>@ViewBag.TotalMisiones</h3>
+                <p>Misiones Activas</p>
+                <a asp-controller="Misiones" asp-action="Index" class="btn-wow btn-sm">📜 Ver Misiones</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 📊 Gráfico circular -->
+<div class="wow-section text-center mb-5">
+    <h3 class="text-warning mb-4">📊 Distribución de Misiones por Estado</h3>
+    <canvas id="chartMisiones" width="400" height="200"></canvas>
+</div>
+
+<!-- ⚡ Actividad reciente -->
+<div class="row mt-5">
+    <div class="col-md-6">
+        <div class="card bg-dark text-light border-warning shadow-lg mb-4">
+            <div class="card-header text-warning fw-bold">🧝‍♂️ Últimos Héroes Registrados</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    @foreach (var heroe in ultimosHeroes)
+                    {
+                        <li class="list-group-item bg-dark text-light border-secondary">
+                            ⚔️ @heroe
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card bg-dark text-light border-warning shadow-lg mb-4">
+            <div class="card-header text-warning fw-bold">📜 Últimas Misiones Creadas</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    @foreach (var mision in ultimasMisiones)
+                    {
+                        <li class="list-group-item bg-dark text-light border-secondary">
+                            🗺️ @mision
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('chartMisiones');
+        const data = {
+            labels: [@string.Join(",", estadisticas.Select(s => $"'{s.Estado}'"))],
+            datasets: [{
+                label: 'Misiones',
+                data: [@string.Join(",", estadisticas.Select(s => s.Cantidad))],
+                backgroundColor: [
+                    '#c8a554', // Dorado
+                    '#6b0d0d', // Rojo Horda
+                    '#0f2742', // Azul Alianza
+                    '#8a6d3b'  // Bronce Neutro
+                ],
+                borderColor: '#222',
+                borderWidth: 2
+            }]
+        };
+
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: data,
+            options: {
+                plugins: {
+                    legend: {
+                        labels: { color: '#fff' },
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+    </script>
+}
+
+

@@ -1,0 +1,41 @@
+﻿@model IEnumerable<WOW.Models.Maestro>
+@{
+    ViewData["Title"] = "Resultados de búsqueda";
+}
+
+<h1 class="text-center mb-4">🔮 Resultados de Búsqueda</h1>
+<p class="text-center text-warning">
+    Término: <strong>@ViewBag.TerminoBusqueda</strong> — Resultados: @ViewBag.CantidadResultados
+</p>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-danger text-center">No se encontraron maestros con ese criterio.</div>
+}
+else
+{
+    @foreach (var grupo in Model.GroupBy(m => m.Especialidad))
+    {
+        <h3 class="mt-4 text-warning">✨ @grupo.Key ✨</h3>
+        <div class="row">
+            @foreach (var maestro in grupo)
+            {
+                <div class="col-md-4 mb-3">
+                    <div class="card bg-dark text-light border-warning">
+                        <div class="card-body">
+                            <h4>@maestro.Nombre</h4>
+                            <p><strong>Linaje:</strong> @maestro.Linaje</p>
+                            <p><strong>Experiencia:</strong> @maestro.AniosExperiencia años</p>
+                            <a asp-action="Detalle" asp-route-codigoMaestro="@maestro.CodigoMaestro" class="btn-wow btn-sm">📜 Ver</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+}
+
+<div class="text-center mt-4">
+    <a asp-action="Buscar" class="btn btn-secondary">🔄 Nueva búsqueda</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">🏛️ Volver al Consejo</a>
+</div>

@@ -1,0 +1,69 @@
+﻿@model WOW.Models.Maestro
+@{
+    ViewData["Title"] = "Registrar Maestro";
+}
+
+<h1 class="text-center mb-4">✨ Registrar nuevo Maestro</h1>
+
+<form asp-action="Crear" method="post" class="wow-section">
+    <div class="mb-3">
+        <label asp-for="CodigoMaestro"></label>
+        <input asp-for="CodigoMaestro" class="form-control" />
+        <span asp-validation-for="CodigoMaestro" class="text-danger"></span>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label asp-for="Nombre"></label>
+            <input asp-for="Nombre" class="form-control" />
+        </div>
+        <div class="col-md-6 mb-3">
+            <label asp-for="Linaje"></label>
+            <input asp-for="Linaje" class="form-control" />
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Correo"></label>
+        <input asp-for="Correo" class="form-control" />
+        <span asp-validation-for="Correo" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="CanalComunicacion"></label>
+        <input asp-for="CanalComunicacion" class="form-control" />
+        <span asp-validation-for="CanalComunicacion" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Especialidad"></label>
+        <input asp-for="Especialidad" class="form-control" />
+        <span asp-validation-for="Especialidad" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NumeroSelloMagico"></label>
+        <input asp-for="NumeroSelloMagico" class="form-control" />
+        <span asp-validation-for="NumeroSelloMagico" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Horarios"></label>
+        <input asp-for="Horarios" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="AniosExperiencia"></label>
+        <input asp-for="AniosExperiencia" class="form-control" type="number" />
+        <span asp-validation-for="AniosExperiencia" class="text-danger"></span>
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn-wow">💾 Guardar</button>
+        <a asp-action="Index" class="btn btn-secondary ms-2">⬅️ Volver</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

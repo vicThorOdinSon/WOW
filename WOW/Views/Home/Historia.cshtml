@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Historia de Azeroth";
+}
+
+<div class="wow-section">
+    <h1 class="mb-4">@ViewBag.TituloSeccion</h1>
+    <p class="lead mb-4">@ViewBag.Descripcion</p>
+
+    <div class="wow-scroll-text p-4 rounded">
+        <p>
+            Desde los albores del tiempo, los titanes forjaron los mundos y dieron forma a Azeroth, una joya entre las estrellas.
+            Los dragones antiguos custodiaban sus cielos, mientras las razas mortales levantaban reinos sobre su superficie.
+        </p>
+        <p>
+            La Guerra de los Ancestros, la invasión de la Legión Ardiente y la llegada del Azote marcaron eras de caos y gloria.
+            De la Alianza y la Horda surgieron héroes que decidieron el destino del mundo.
+        </p>
+        <p>
+            Ahora, tú, aventurero, estás llamado a escribir el siguiente capítulo de esta historia sin fin...
+        </p>
+    </div>
+
+    <a class="btn-wow mt-4" asp-controller="Home" asp-action="Clases">⚔️ Conoce las Clases</a>
+</div>

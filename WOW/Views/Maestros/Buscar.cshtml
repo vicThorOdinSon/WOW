@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Buscar Maestro";
+}
+
+<h1 class="text-center mb-4">🔍 Buscar Maestro</h1>
+
+<form asp-action="Buscar" method="post" class="wow-section text-center">
+    <p>Introduce el nombre, especialidad o sello mágico:</p>
+    <input type="text" name="termino" class="form-control text-center mb-3" placeholder="Ejemplo: Luz, Forja, LX-2341" />
+    <button type="submit" class="btn-wow">Buscar</button>
+</form>
+
+@if (ViewBag.Mensaje != null)
+{
+    <div class="alert alert-warning mt-3 text-center">@ViewBag.Mensaje</div>
+}

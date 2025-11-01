@@ -1,0 +1,31 @@
+﻿@model WOW.Models.Heroe
+
+@{
+    ViewData["Title"] = "Detalle del Héroe";
+}
+
+<h2 class="text-warning text-center mb-4">🧝‍♂️ Detalle del Héroe</h2>
+
+<div class="card bg-dark text-light border-warning shadow-lg p-4">
+    <div class="card-body">
+        <h3 class="text-warning mb-3">@Model.Nombre</h3>
+        <p><strong>Código:</strong> @Model.CodigoHeroe</p>
+        <p><strong>Raza:</strong> @Model.Raza</p>
+        <p><strong>Clase:</strong> @Model.Clase</p>
+        <p><strong>Reino:</strong> @Model.Reino</p>
+        <p><strong>Correo:</strong> @Model.Correo</p>
+        <p><strong>Nivel de Poder:</strong> @Model.NivelPoder</p>
+        <p><strong>Arma Principal:</strong> @Model.ArmaPrincipal</p>
+        <p><strong>Gremio:</strong> @Model.Gremio</p>
+        <p><strong>Edad (Años Azeroth):</strong> @Model.Edad</p>
+        <hr class="border-warning" />
+        <p class="fw-bold text-center text-warning">
+            🏆 @Model.TituloCompleto
+        </p>
+    </div>
+</div>
+
+<div class="text-center mt-4">
+    <a asp-action="Editar" asp-route-id="@Model.CodigoHeroe" class="btn btn-outline-info me-2">✏️ Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">⬅️ Volver</a>
+</div>

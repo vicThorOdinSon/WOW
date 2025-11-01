@@ -1,0 +1,22 @@
+﻿@model WOW.Models.Mision
+@{
+    ViewData["Title"] = "Detalle de Misión";
+}
+
+<h1 class="text-center mb-4">📜 Detalle de Misión</h1>
+
+<div class="wow-section">
+    <h3 class="text-warning">@Model.Titulo</h3>
+    <p><strong>Código:</strong> @Model.CodigoMision</p>
+    <p><strong>Descripción:</strong> @Model.Descripcion</p>
+    <p><strong>Dificultad:</strong> @Model.Dificultad</p>
+    <p><strong>Estado:</strong> @Model.EstadoAutomatico</p>
+    <p><strong>Recompensa:</strong> @Model.Recompensa</p>
+    <p><strong>Héroe Asignado:</strong> @(Model.CodigoHeroe ?? "Ninguno")</p>
+    <p><strong>Fecha Asignación:</strong> @Model.FechaAsignacion.ToShortDateString()</p>
+    <p><strong>Fecha Límite:</strong> @(Model.FechaLimite?.ToShortDateString() ?? "-")</p>
+
+    <div class="text-center mt-3">
+        <a asp-action="Index" class="btn-wow">⬅️ Volver</a>
+    </div>
+</div>

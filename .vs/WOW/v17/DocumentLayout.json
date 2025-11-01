@@ -1,0 +1,716 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\victo\\source\\repos\\WOW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\controllers\\heroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\controllers\\heroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\heroes\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\heroes\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\heroes\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\heroes\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\heroes\\buscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\heroes\\buscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\heroes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\heroes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\heroes\\resultadosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\heroes\\resultadosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Migrations\\20251101223835_InicialWOW.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WOW\\Migrations\\20251101223835_InicialWOW.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\heroe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\heroe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\maestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\faccione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\faccione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\raza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\raza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\placeholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\placeholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\mision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\mision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\misione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\misione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\data\\wowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\data\\wowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\personaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\misiones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\misiones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\models\\gremio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\models\\gremio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\wow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\wow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\misiones\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\misiones\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\misiones\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\misiones\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\controllers\\misionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\controllers\\misionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\controllers\\maestroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\controllers\\maestroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\maestros\\resultadosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\maestros\\resultadosbusqueda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\maestros\\buscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\maestros\\buscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\maestros\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\maestros\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\maestros\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\maestros\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\maestros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\maestros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\home\\clases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\home\\clases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|c:\\users\\victo\\source\\repos\\wow\\wow\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C025941-0363-43CD-8E2F-F333BA3A1EC1}|WOW\\WOW.csproj|solutionrelative:wow\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 36,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251101223835_InicialWOW.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Migrations\\20251101223835_InicialWOW.cs",
+              "RelativeDocumentMoniker": "WOW\\Migrations\\20251101223835_InicialWOW.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Migrations\\20251101223835_InicialWOW.cs",
+              "RelativeToolTip": "WOW\\Migrations\\20251101223835_InicialWOW.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:38:36.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Maestro.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Maestro.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Maestro.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Maestro.cs",
+              "RelativeToolTip": "WOW\\Models\\Maestro.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:33:52.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Faccione.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Faccione.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Faccione.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Faccione.cs",
+              "RelativeToolTip": "WOW\\Models\\Faccione.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:24:45.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WOW\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:24:43.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Hero.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Hero.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Hero.cs",
+              "RelativeToolTip": "WOW\\Models\\Hero.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:23:29.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WowDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Data\\WowDbContext.cs",
+              "RelativeDocumentMoniker": "WOW\\Data\\WowDbContext.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Data\\WowDbContext.cs",
+              "RelativeToolTip": "WOW\\Data\\WowDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:05:00.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Raza.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Raza.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Raza.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Raza.cs",
+              "RelativeToolTip": "WOW\\Models\\Raza.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:02:49.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Mision.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Mision.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Mision.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Mision.cs",
+              "RelativeToolTip": "WOW\\Models\\Mision.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:02:37.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Misione.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Misione.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Misione.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Misione.cs",
+              "RelativeToolTip": "WOW\\Models\\Misione.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T22:02:26.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Inventario.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Inventario.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Inventario.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Inventario.cs",
+              "RelativeToolTip": "WOW\\Models\\Inventario.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:05:53.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Heroe.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Heroe.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Heroe.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Heroe.cs",
+              "RelativeToolTip": "WOW\\Models\\Heroe.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:05:37.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Personaje.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Personaje.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Personaje.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Personaje.cs",
+              "RelativeToolTip": "WOW\\Models\\Personaje.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:05:30.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Gremio.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Gremio.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Gremio.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Gremio.cs",
+              "RelativeToolTip": "WOW\\Models\\Gremio.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:05:23.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Clase.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Clase.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Clase.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Clase.cs",
+              "RelativeToolTip": "WOW\\Models\\Clase.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:05:19.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Placeholder.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Placeholder.cs",
+              "RelativeDocumentMoniker": "WOW\\Models\\Placeholder.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Models\\Placeholder.cs",
+              "RelativeToolTip": "WOW\\Models\\Placeholder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:56:45.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\appsettings.json",
+              "RelativeDocumentMoniker": "WOW\\appsettings.json",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\appsettings.json",
+              "RelativeToolTip": "WOW\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T20:26:48.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WOW.csproj",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\WOW.csproj",
+              "RelativeDocumentMoniker": "WOW\\WOW.csproj",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\WOW.csproj",
+              "RelativeToolTip": "WOW\\WOW.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T20:25:12.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Program.cs",
+              "RelativeDocumentMoniker": "WOW\\Program.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Program.cs",
+              "RelativeToolTip": "WOW\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:10:06.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:50:41.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "WOW\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "WOW\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:49:46.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Misiones\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Detalle.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Misiones\\Detalle.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:42:25.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Crear.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Misiones\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Crear.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Misiones\\Crear.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAIwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:41:55.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Index.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Misiones\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Misiones\\Index.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Misiones\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:40:17.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MisionesController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\MisionesController.cs",
+              "RelativeDocumentMoniker": "WOW\\Controllers\\MisionesController.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\MisionesController.cs",
+              "RelativeToolTip": "WOW\\Controllers\\MisionesController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:39:42.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ResultadosBusqueda.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\ResultadosBusqueda.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Maestros\\ResultadosBusqueda.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\ResultadosBusqueda.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Maestros\\ResultadosBusqueda.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:37:14.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Buscar.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Buscar.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Maestros\\Buscar.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Buscar.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Maestros\\Buscar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:36:46.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Maestros\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Detalle.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Maestros\\Detalle.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:36:22.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Crear.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Maestros\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Crear.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Maestros\\Crear.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:35:54.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Index.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Maestros\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Maestros\\Index.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Maestros\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:35:27.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MaestrosController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\MaestrosController.cs",
+              "RelativeDocumentMoniker": "WOW\\Controllers\\MaestrosController.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\MaestrosController.cs",
+              "RelativeToolTip": "WOW\\Controllers\\MaestrosController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:34:43.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultadosBusqueda.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\ResultadosBusqueda.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Heroes\\ResultadosBusqueda.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\ResultadosBusqueda.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Heroes\\ResultadosBusqueda.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:27:51.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Buscar.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Buscar.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Heroes\\Buscar.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Buscar.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Heroes\\Buscar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:27:08.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Heroes\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Detalle.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Heroes\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:26:39.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Heroes\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Registrar.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Heroes\\Registrar.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAYwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:26:01.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Index.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Heroes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Heroes\\Index.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Heroes\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:25:18.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HeroesController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\HeroesController.cs",
+              "RelativeDocumentMoniker": "WOW\\Controllers\\HeroesController.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\HeroesController.cs",
+              "RelativeToolTip": "WOW\\Controllers\\HeroesController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAgwKEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:23:37.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Clases.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Clases.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Home\\Clases.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Clases.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Home\\Clases.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:10:57.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Historia.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Historia.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Home\\Historia.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Historia.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Home\\Historia.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:10:14.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:09:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WOW\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WOW\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T19:08:24.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WOW\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WOW\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAuwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T19:06:28.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WOW\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\victo\\source\\repos\\WOW\\WOW\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WOW\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAcwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-01T19:05:52.187Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

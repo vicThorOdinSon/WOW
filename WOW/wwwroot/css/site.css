@@ -1,0 +1,164 @@
+﻿/* === WOW THEME === */
+:root {
+    --wow-gold: #c8a554;
+    --wow-red: #6b0d0d;
+    --wow-dark: #0c0b10;
+    --wow-light: #f5e6c5;
+    --wow-shadow: rgba(0,0,0,0.6);
+    --radius: 14px;
+}
+
+body {
+    background: url('/images/azeroth-bg.jpg') center/cover no-repeat fixed;
+    color: var(--wow-light);
+    font-family: 'Cinzel', serif;
+    text-shadow: 1px 1px 2px var(--wow-shadow);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: var(--wow-dark);
+    border-bottom: 2px solid var(--wow-gold);
+    font-family: 'Cinzel Decorative', cursive;
+}
+
+.navbar-brand {
+    color: var(--wow-gold);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+a, .btn-link {
+    color: var(--wow-gold);
+}
+
+.btn-wow {
+    background: var(--wow-red);
+    color: var(--wow-light);
+    border: 1px solid var(--wow-gold);
+    border-radius: var(--radius);
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+
+    .btn-wow:hover {
+        background: var(--wow-gold);
+        color: var(--wow-dark);
+    }
+
+footer {
+    background: var(--wow-dark);
+    color: var(--wow-light);
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid var(--wow-gold);
+    margin-top: auto;
+}
+.wow-section {
+    background: rgba(12, 11, 16, 0.8);
+    padding: 40px;
+    border-radius: 14px;
+    border: 1px solid var(--wow-gold);
+    box-shadow: 0 0 20px var(--wow-shadow);
+}
+
+.wow-scroll-text {
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--wow-gold);
+    font-family: 'Cinzel', serif;
+    line-height: 1.6;
+}
+/* ===== 🎨 Estilo Santuario de Azeroth ===== */
+:root {
+    --wow-dark: #0b0d13; /* fondo base oscuro */
+    --wow-panel: #1a1f29; /* paneles oscuros */
+    --wow-gold: #c8a554; /* dorado */
+    --wow-light: #f8f6ef; /* texto claro */
+    --wow-blue: #1d3a57; /* azul alianza */
+    --wow-red: #5a0a0a; /* rojo horda */
+}
+
+/* Fondo global con textura mágica */
+body {
+    background: radial-gradient(ellipse at top, rgba(28, 33, 46, 0.9) 0%, rgba(8, 10, 16, 0.98) 100%), url("https://i.imgur.com/UlWpmgq.jpeg") center/cover fixed no-repeat;
+    color: var(--wow-light);
+    font-family: 'Cinzel', serif;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid var(--wow-gold);
+}
+
+.navbar-brand {
+    font-family: 'Cinzel Decorative', cursive;
+    color: var(--wow-gold) !important;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #c8a554;
+}
+
+.nav-link {
+    color: var(--wow-light) !important;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+    .nav-link:hover {
+        color: var(--wow-gold) !important;
+        text-shadow: 0 0 8px var(--wow-gold);
+    }
+
+/* Tarjetas y secciones */
+.card {
+    background-color: var(--wow-panel);
+    border: 1px solid var(--wow-gold);
+    border-radius: 12px;
+    box-shadow: 0 0 14px rgba(200, 165, 84, 0.3);
+    transition: transform 0.2s ease;
+}
+
+    .card:hover {
+        transform: scale(1.03);
+    }
+
+/* Botones estilo WOW */
+.btn-wow {
+    background-color: var(--wow-gold);
+    border: none;
+    color: #111;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+    border-radius: 8px;
+    padding: 6px 16px;
+    box-shadow: 0 0 10px rgba(200,165,84,0.5);
+    transition: all 0.2s ease-in-out;
+}
+
+    .btn-wow:hover {
+        background-color: #e7c96b;
+        transform: scale(1.05);
+    }
+
+/* Footer */
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    border-top: 2px solid var(--wow-gold);
+    color: var(--wow-light);
+    text-shadow: 0 0 8px #000;
+}
+
+/* Wow-section (contenedores especiales) */
+.wow-section {
+    background-color: rgba(20, 24, 30, 0.8);
+    border: 1px solid var(--wow-gold);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(200, 165, 84, 0.2);
+}

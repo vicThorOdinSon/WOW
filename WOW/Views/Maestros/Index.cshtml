@@ -1,0 +1,33 @@
+﻿@model IEnumerable<WOW.Models.Maestro>
+@{
+    ViewData["Title"] = "Maestros de Azeroth";
+}
+
+<h1 class="text-center mb-4">🏛️ Consejo de Maestros de Azeroth</h1>
+<p class="text-center text-warning">Total de maestros registrados: @ViewBag.TotalMaestros</p>
+
+<div class="text-center mb-3">
+    <a asp-action="Crear" class="btn-wow">➕ Registrar Maestro</a>
+    <a asp-action="Buscar" class="btn-wow ms-2">🔍 Buscar Maestro</a>
+</div>
+
+<div class="row justify-content-center">
+    @foreach (var m in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card bg-dark text-light border-warning">
+                <div class="card-body">
+                    <h4 class="card-title text-warning">@m.TituloCompleto</h4>
+                    <p><strong>Especialidad:</strong> @m.Especialidad</p>
+                    <p><strong>Años de experiencia:</strong> @m.AniosExperiencia</p>
+                    <a asp-action="Detalle" asp-route-codigoMaestro="@m.CodigoMaestro" class="btn-wow btn-sm">📜 Ver Detalle</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success text-center mt-3">@TempData["Mensaje"]</div>
+}
