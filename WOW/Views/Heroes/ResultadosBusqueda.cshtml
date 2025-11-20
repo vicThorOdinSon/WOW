@@ -1,59 +1,41 @@
 ﻿@model IEnumerable<WOW.Models.Heroe>
-
 @{
-    ViewData["Title"] = "Resultados de Búsqueda";
+    ViewData["Title"] = "Resultados de búsqueda de Héroes";
 }
 
-<h2 class="text-warning text-center mb-4">🧭 Resultados para "@ViewBag.TerminoBusqueda"</h2>
+<h1 class="text-center mb-4">🏹 Resultados de Búsqueda de Héroes</h1>
+<p class="text-center text-warning">
+    Término: <strong>@ViewBag.TerminoBusqueda</strong> — Resultados: @ViewBag.CantidadResultados
+</p>
 
 @if (!Model.Any())
 {
-    <div class="alert alert-info text-center">No se encontraron héroes que coincidan con la búsqueda.</div>
+    <div class="alert alert-danger text-center">No se encontraron héroes con ese criterio.</div>
 }
 else
 {
-    <div class="text-center mb-3">
-        <span class="badge bg-warning text-dark p-2">
-            @ViewBag.CantidadResultados resultado(s)
-        </span>
-    </div>
-
-    <table class="table table-dark table-bordered table-striped align-middle">
-        <thead class="table-warning text-center">
-            <tr>
-                <th>Código</th>
-                <th>Nombre</th>
-                <th>Raza</th>
-                <th>Clase</th>
-                <th>Nivel</th>
-                <th>Arma</th>
-                <th>Título Completo</th>
-                <th>Acciones</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach (var heroe in Model)
+    @foreach (var grupo in Model.GroupBy(h => h.Clase))
+    {
+        <h3 class="mt-4 text-warning">⚔️ @grupo.Key ⚔️</h3>
+        <div class="row">
+            @foreach (var heroe in grupo)
             {
-                <tr>
-                    <td>@heroe.CodigoHeroe</td>
-                    <td>@heroe.Nombre</td>
-                    <td>@heroe.Raza</td>
-                    <td>@heroe.Clase</td>
-                    <td>@heroe.NivelPoder</td>
-                    <td>@heroe.ArmaPrincipal</td>
-                    <td>@heroe.TituloCompleto</td>
-                    <td class="text-center">
-                        <a asp-action="Detalle" asp-route-id="@heroe.CodigoHeroe" class="btn btn-sm btn-outline-warning">👁️</a>
-                        <a asp-action="Editar" asp-route-id="@heroe.CodigoHeroe" class="btn btn-sm btn-outline-info">✏️</a>
-                        <a asp-action="Eliminar" asp-route-id="@heroe.CodigoHeroe" class="btn btn-sm btn-outline-danger">💀</a>
-                    </td>
-                </tr>
+                <div class="col-md-4 mb-3">
+                    <div class="card bg-dark text-light border-warning">
+                        <div class="card-body">
+                            <h4>@heroe.Nombre</h4>
+                            <p><strong>Raza:</strong> @heroe.Raza</p>
+                            <p><strong>Nivel de poder:</strong> @heroe.NivelPoder</p>
+                            <a asp-action="Detalle" asp-route-id="@heroe.CodigoHeroe" class="btn-wow btn-sm">📜 Ver Detalle</a>
+                        </div>
+                    </div>
+                </div>
             }
-        </tbody>
-    </table>
+        </div>
+    }
 }
 
-<div class="text-center mt-3">
-    <a asp-action="Buscar" class="btn btn-wow">🔎 Nueva búsqueda</a>
-    <a asp-action="Index" class="btn btn-secondary">⬅️ Volver</a>
+<div class="text-center mt-4">
+    <a asp-action="Buscar" class="btn btn-secondary">🔄 Nueva búsqueda</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">⚔️ Volver al Salón de Héroes</a>
 </div>

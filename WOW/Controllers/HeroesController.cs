@@ -32,8 +32,18 @@ namespace WOW.Controllers
             if (heroe == null)
                 return NotFound();
 
+            // 🔹 Agregamos una lista de otros héroes destacados (excepto el actual)
+            var otros = await _context.Heroes
+                .Where(h => h.CodigoHeroe != id)
+                .OrderByDescending(h => h.NivelPoder)
+                .Take(3)
+                .ToListAsync();
+
+            ViewBag.OtrosHeroes = otros;
+
             return View(heroe);
         }
+
 
         // GET: Heroes/Crear
         public IActionResult Crear()

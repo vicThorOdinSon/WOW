@@ -1,0 +1,73 @@
+﻿@model WOW.Models.Heroe
+@{
+    ViewData["Title"] = "Registrar Héroe";
+}
+
+<h1 class="text-center mb-4">⚔️ Registrar nuevo Héroe</h1>
+
+<form asp-action="Crear" method="post" class="wow-section">
+    <div class="mb-3">
+        <label asp-for="CodigoHeroe"></label>
+        <input asp-for="CodigoHeroe" class="form-control" />
+        <span asp-validation-for="CodigoHeroe" class="text-danger"></span>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label asp-for="Nombre"></label>
+            <input asp-for="Nombre" class="form-control" />
+        </div>
+        <div class="col-md-6 mb-3">
+            <label asp-for="Raza"></label>
+            <input asp-for="Raza" class="form-control" />
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label asp-for="Clase"></label>
+            <input asp-for="Clase" class="form-control" />
+        </div>
+        <div class="col-md-6 mb-3">
+            <label asp-for="Reino"></label>
+            <input asp-for="Reino" class="form-control" />
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Correo"></label>
+        <input asp-for="Correo" class="form-control" />
+        <span asp-validation-for="Correo" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NivelPoder"></label>
+        <input asp-for="NivelPoder" class="form-control" type="number" />
+        <span asp-validation-for="NivelPoder" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ArmaPrincipal"></label>
+        <input asp-for="ArmaPrincipal" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Gremio"></label>
+        <input asp-for="Gremio" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="FechaNacimiento"></label>
+        <input asp-for="FechaNacimiento" type="date" class="form-control" />
+        <span asp-validation-for="FechaNacimiento" class="text-danger"></span>
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn-wow">💾 Guardar</button>
+        <a asp-action="Index" class="btn btn-secondary ms-2">⬅️ Volver</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

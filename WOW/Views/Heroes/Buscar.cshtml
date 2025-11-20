@@ -2,20 +2,16 @@
     ViewData["Title"] = "Buscar Héroe";
 }
 
-<h2 class="text-warning text-center mb-4">🔎 Búsqueda de Héroes</h2>
+<h1 class="text-center mb-4">🗡️ Buscar Héroe</h1>
+
+<form asp-action="Buscar" method="post" class="wow-section text-center">
+    <p>Introduce el nombre, raza, clase o reino del héroe:</p>
+    <input type="text" name="termino" class="form-control text-center mb-3"
+           placeholder="Ejemplo: Tharion, Orco, Guerrero, Ventormenta" />
+    <button type="submit" class="btn-wow">Buscar</button>
+</form>
 
 @if (ViewBag.Mensaje != null)
 {
-    <div class="alert alert-danger text-center">@ViewBag.Mensaje</div>
+    <div class="alert alert-warning mt-3 text-center">@ViewBag.Mensaje</div>
 }
-
-<form asp-action="Buscar" method="post" class="text-center">
-    <div class="input-group mb-3 justify-content-center" style="max-width: 500px; margin: 0 auto;">
-        <input type="text" name="termino" class="form-control" placeholder="Nombre, raza, clase o código..." />
-        <button type="submit" class="btn btn-wow">Buscar</button>
-    </div>
-</form>
-
-<div class="text-center">
-    <a asp-action="Index" class="btn btn-secondary mt-3">⬅️ Volver al listado</a>
-</div>

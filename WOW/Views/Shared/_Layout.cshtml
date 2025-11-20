@@ -1,121 +1,52 @@
-﻿@{
-    Layout = null;
-}
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - Reinos de Azeroth</title>
 
-    <!-- Bootstrap -->
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" />
-
-    <!-- Fuentes temáticas -->
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --wow-dark: #0d0d0d;
-            --wow-light: #f4e6c1;
-            --wow-gold: #c8a554;
-            --wow-blood: #6b0d0d;
-            --wow-shadow: rgba(200, 165, 84, 0.3);
-        }
-
-        body {
-            font-family: 'Cinzel', serif;
-            background: radial-gradient(circle at top center, #1a1a1a 0%, #000 80%);
-            color: var(--wow-light);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .navbar {
-            background: linear-gradient(to right, #1a1a1a, #000);
-            border-bottom: 2px solid var(--wow-gold);
-            font-family: 'Cinzel Decorative', cursive;
-        }
-
-        .nav-link {
-            color: var(--wow-light) !important;
-            transition: all 0.2s ease;
-        }
-
-            .nav-link:hover {
-                color: var(--wow-gold) !important;
-                text-shadow: 0 0 6px var(--wow-gold);
-            }
-
-        footer {
-            margin-top: auto;
-            font-family: 'Cinzel Decorative', cursive;
-        }
-
-        main {
-            padding-top: 2rem;
-            padding-bottom: 4rem;
-        }
-
-        /* Botón mágico */
-        .btn-wow {
-            background-color: var(--wow-gold);
-            border: none;
-            color: #000;
-            font-weight: bold;
-            transition: all 0.2s ease;
-        }
-
-            .btn-wow:hover {
-                background-color: #e6c56c;
-                box-shadow: 0 0 10px var(--wow-gold);
-            }
-    </style>
-
-    <link rel="icon" href="~/images/wow-icon.png" type="image/png" />
+    <link rel="icon" href="~/images/logo-azeroth.png" type="image/png" />
 </head>
-<body>
-    <!-- 🔱 NAVBAR PRINCIPAL -->
-    <nav class="navbar navbar-expand-lg">
-        <div class="container">
-            <a class="navbar-brand text-warning fw-bold" asp-controller="Dashboard" asp-action="Index">
-                ⚔️ Reinos de Azeroth
+<body class="wow-bg">
+
+    <!-- 🎥 Video de fondo global -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="https://blz-contentstack-assets.akamaized.net/v3/assets/blt3452e3b114fab0cd/bltf0dac766ac1ae2cf/68ace29e88b9fcac42873d0f/MidnightMasthead.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay-dark"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg wow-navbar fixed-top">
+        <div class="container-fluid justify-content-between">
+            <a class="navbar-brand d-flex align-items-center text-warning fw-bold" asp-controller="Dashboard" asp-action="Index">
+                <img src="~/images/logo.png" alt="Reinos de Azeroth" class="wow-logo-nav me-2" />
+                REINOS DE AZEROTH
             </a>
 
-            <button class="navbar-toggler text-light border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
 
+            <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                ☰
+            </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" asp-controller="Dashboard" asp-action="Index">🧭 Santuario</a></li>
-                    <li class="nav-item"><a class="nav-link" asp-controller="Heroes" asp-action="Index">⚔️ Héroes</a></li>
-                    <li class="nav-item"><a class="nav-link" asp-controller="Maestros" asp-action="Index">🔮 Maestros</a></li>
-                    <li class="nav-item"><a class="nav-link" asp-controller="Misiones" asp-action="Index">📜 Misiones</a></li>
-                    <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">🏰 Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Historia">📖 Historia</a></li>
+                    <li><a class="nav-link text-light" asp-controller="Dashboard" asp-action="Index">🧭 Santuario</a></li>
+                    <li><a class="nav-link text-light" asp-controller="Heroes" asp-action="Index">⚔️ Héroes</a></li>
+                    <li><a class="nav-link text-light" asp-controller="Maestros" asp-action="Index">🔮 Maestros</a></li>
+                    <li><a class="nav-link text-light" asp-controller="Misiones" asp-action="Index">📜 Misiones</a></li>
+                    <li><a class="nav-link text-light" asp-controller="Home" asp-action="Historia">📖 Historia</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- 🌌 CONTENIDO PRINCIPAL -->
-    <main class="container">
+    <!-- CONTENIDO -->
+    <main role="main" class="container-fluid py-5 text-center text-light">
         @RenderBody()
     </main>
-
-    <!-- 🕯️ FOOTER -->
-    <footer class="text-center py-3 border-top border-warning mt-auto">
-        <p class="mb-1">© 2025 – Reinos de Azeroth</p>
-        <p class="small text-muted">Forjado con magia arcana en ASP.NET Core MVC</p>
-        <div>
-            <a href="https://worldofwarcraft.blizzard.com/" target="_blank" class="text-warning text-decoration-none">
-                🌐 Visitar los Reinos Oficiales
-            </a>
-        </div>
-    </footer>
 
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     @RenderSection("Scripts", required: false)

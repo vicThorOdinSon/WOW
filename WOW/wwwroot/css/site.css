@@ -1,164 +1,155 @@
 ﻿/* === WOW THEME === */
-:root {
-    --wow-gold: #c8a554;
-    --wow-red: #6b0d0d;
-    --wow-dark: #0c0b10;
-    --wow-light: #f5e6c5;
-    --wow-shadow: rgba(0,0,0,0.6);
-    --radius: 14px;
+/* === VIDEO DE FONDO GLOBAL === */
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    filter: brightness(1.3) saturate(1.2);
 }
 
-body {
-    background: url('/images/azeroth-bg.jpg') center/cover no-repeat fixed;
-    color: var(--wow-light);
+.overlay-dark {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+/* === NAVBAR === */
+/* === EFECTO MÁGICO EN LOGO NAVBAR === */
+/* === ICONO DORADO AZEROTH === */
+.wow-logo-nav {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 50%;
+    filter: drop-shadow(0 0 8px #ffd700);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+    .wow-logo-nav:hover {
+        transform: scale(1.15);
+        filter: drop-shadow(0 0 15px #ffec8b);
+    }
+
+
+/* Giro suave continuo */
+@keyframes rotarArcano {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Pulso de luz dorada */
+@keyframes resplandorArcano {
+    0% {
+        filter: drop-shadow(0 0 8px #d4af37);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 20px #ffec8b) brightness(1.3);
+    }
+
+    100% {
+        filter: drop-shadow(0 0 10px #ffd36b);
+    }
+}
+
+
+/* === HERO CONTENT === */
+.hero-content {
+    margin-top: 9rem;
+    text-shadow: 1px 1px 8px #000;
+}
+
+.wow-logo-main {
+    width: 420px;
+    max-width: 90%;
+    filter: drop-shadow(0 0 20px #ffec8b);
+    animation: fadeIn 3s ease-out;
+}
+
+.wow-title {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 2.8rem;
+    color: #f5e6b1;
+}
+
+    .wow-title span {
+        color: #ffec8b;
+        text-shadow: 0 0 12px #ffec8b;
+    }
+
+.wow-subtitle {
     font-family: 'Cinzel', serif;
-    text-shadow: 1px 1px 2px var(--wow-shadow);
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+    color: #c8b887;
+    font-size: 1.3rem;
 }
 
-.navbar {
-    background-color: var(--wow-dark);
-    border-bottom: 2px solid var(--wow-gold);
-    font-family: 'Cinzel Decorative', cursive;
-}
-
-.navbar-brand {
-    color: var(--wow-gold);
-    font-weight: bold;
-    text-transform: uppercase;
-}
-
-a, .btn-link {
-    color: var(--wow-gold);
-}
-
+/* === BOTÓN WOW === */
 .btn-wow {
-    background: var(--wow-red);
-    color: var(--wow-light);
-    border: 1px solid var(--wow-gold);
-    border-radius: var(--radius);
-    padding: 8px 16px;
-    transition: 0.3s;
-}
-
-    .btn-wow:hover {
-        background: var(--wow-gold);
-        color: var(--wow-dark);
-    }
-
-footer {
-    background: var(--wow-dark);
-    color: var(--wow-light);
-    padding: 10px;
-    text-align: center;
-    border-top: 2px solid var(--wow-gold);
-    margin-top: auto;
-}
-.wow-section {
-    background: rgba(12, 11, 16, 0.8);
-    padding: 40px;
-    border-radius: 14px;
-    border: 1px solid var(--wow-gold);
-    box-shadow: 0 0 20px var(--wow-shadow);
-}
-
-.wow-scroll-text {
-    max-height: 400px;
-    overflow-y: auto;
-    background-color: rgba(0, 0, 0, 0.5);
-    border: 1px solid var(--wow-gold);
-    font-family: 'Cinzel', serif;
-    line-height: 1.6;
-}
-/* ===== 🎨 Estilo Santuario de Azeroth ===== */
-:root {
-    --wow-dark: #0b0d13; /* fondo base oscuro */
-    --wow-panel: #1a1f29; /* paneles oscuros */
-    --wow-gold: #c8a554; /* dorado */
-    --wow-light: #f8f6ef; /* texto claro */
-    --wow-blue: #1d3a57; /* azul alianza */
-    --wow-red: #5a0a0a; /* rojo horda */
-}
-
-/* Fondo global con textura mágica */
-body {
-    background: radial-gradient(ellipse at top, rgba(28, 33, 46, 0.9) 0%, rgba(8, 10, 16, 0.98) 100%), url("https://i.imgur.com/UlWpmgq.jpeg") center/cover fixed no-repeat;
-    color: var(--wow-light);
-    font-family: 'Cinzel', serif;
-    min-height: 100vh;
-}
-
-/* Navbar */
-.navbar {
-    background-color: rgba(0, 0, 0, 0.85);
-    backdrop-filter: blur(6px);
-    border-bottom: 2px solid var(--wow-gold);
-}
-
-.navbar-brand {
-    font-family: 'Cinzel Decorative', cursive;
-    color: var(--wow-gold) !important;
-    letter-spacing: 1px;
-    text-shadow: 0 0 8px #c8a554;
-}
-
-.nav-link {
-    color: var(--wow-light) !important;
-    font-weight: 500;
-    transition: all 0.2s ease-in-out;
-}
-
-    .nav-link:hover {
-        color: var(--wow-gold) !important;
-        text-shadow: 0 0 8px var(--wow-gold);
-    }
-
-/* Tarjetas y secciones */
-.card {
-    background-color: var(--wow-panel);
-    border: 1px solid var(--wow-gold);
-    border-radius: 12px;
-    box-shadow: 0 0 14px rgba(200, 165, 84, 0.3);
-    transition: transform 0.2s ease;
-}
-
-    .card:hover {
-        transform: scale(1.03);
-    }
-
-/* Botones estilo WOW */
-.btn-wow {
-    background-color: var(--wow-gold);
+    background-color: #d4af37;
+    color: #1c1c1c;
     border: none;
-    color: #111;
     font-weight: bold;
     font-family: 'Cinzel', serif;
-    border-radius: 8px;
-    padding: 6px 16px;
-    box-shadow: 0 0 10px rgba(200,165,84,0.5);
-    transition: all 0.2s ease-in-out;
+    padding: 10px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #c8a554;
+    transition: all 0.3s ease;
 }
 
     .btn-wow:hover {
-        background-color: #e7c96b;
+        background-color: #ffec8b;
+        box-shadow: 0 0 25px #ffec8b;
         transform: scale(1.05);
     }
 
-/* Footer */
-footer {
-    background: rgba(0, 0, 0, 0.8);
-    border-top: 2px solid var(--wow-gold);
-    color: var(--wow-light);
-    text-shadow: 0 0 8px #000;
+/* === ANIMACIONES === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
-/* Wow-section (contenedores especiales) */
-.wow-section {
-    background-color: rgba(20, 24, 30, 0.8);
-    border: 1px solid var(--wow-gold);
-    border-radius: 10px;
-    padding: 20px;
-    box-shadow: 0 0 20px rgba(200, 165, 84, 0.2);
+@keyframes pulsoLuz {
+    0%,100% {
+        filter: drop-shadow(0 0 10px #d4af37);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 20px #ffec8b);
+    }
+}
+
+.animate-fade {
+    animation: fadeIn 2s ease forwards;
+}
+
+.animate-slide {
+    animation: slideUp 2s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
